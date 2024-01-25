@@ -7,10 +7,10 @@ When working on mainframe environment a lot of commands are being used. Very oft
 ## The Key Sequences
 
 The Zowe TN3270 has implemented this feature as The Key Sequences. You can define the sequence of key strokes:
-* Normal keys - 'A', 'B', ...
-* Key modifiers - `Ctrl', 'Alt', 'Shift'
+* Normal keys - `A`, `B`, ...
+* Key modifiers - `Ctrl`, `Alt`, `Shift`
 * Function keys - `F1`, `F2`, ...
-* Combination 
+* Combinations
 * Prompt - get the value as user's input
 
 ## Examples
@@ -28,33 +28,83 @@ As a `SPUFI` user, you need to type prefix `SYSIBM.SYS` several times when writi
   ]
 }
 ```
-* The `title` is visible on the Key Sequences bar and the `description` is hover help for that menu item.
-* Keys - what will be typed on the current cursor position
+* The `title` is visible on the Key Sequences bar and the `description` is hover help for that menu item
+* `SYSIBM.SYS` will be typed on the current cursor position
+  * Note: TN3270 is not checking if the current cursor position is editable
+
+### Start New ISPF Panel
+
+When using `ISPF` environment, you would be probably using a lot of `START`, `SWAP NEXT`, `P.3.4` and so on. This `ISPF START` example is extended to use special characters. 
 
 ```
 {
-   "keySequences":[
-     
+   "title": "START", "description": "ISPF: START new ISPF panel",
+   "keys":[
+      { "special": "Home" },
+      { "normal": "E", "ctrl": "true" },
+      { "normal": "START" },
+      { "special": "Enter" }
+   ]
+}
+```
+We already know `title` and `description`, let's focus on the rest:
+* `Home` key to get on the command line
+  * This depends on your `ISPF` setting, this example suppose command line on the top
+* `Ctrl+E` is a defined keyboard shortcut for TN3270 to clear from the current cursor position till the end of the field
+  * There might be previous command, it is better to delete entire command line
+* Type `START` and hit `Enter`
+
+### Prompt Example
+Last example is using `prompt` feature to get the input and use it.
+```
       {
-         "title":"START",
-         "description":"ISPF: START new ISPF panel",
+         "title": "Srchfor",
+         "description": "ISPF: srchfor 'string'",
          "keys":[
-            { "special":"Home" },
-            { "normal":"E", "ctrl":"true" },
-            { "normal":"START" },
-            { "special":"Enter" }
+            { "special": "Home" },
+            { "normal": "E", "ctrl": "true" },
+            { "normal": "srchfor '"},
+            { "prompt": "String to find" },
+            { "normal": "'" },
+            { "special": "Enter" }
+         ]
+      }
+```
+
+## Everything Together
+
+* Where to save
+* How to define keys
+
+```
+{
+   "keySequences" :[
+      {
+         "title": "SYSIBM", "description": "TEXT: SYSIBM.SYS",
+         "keys":[
+            { "normal": "SYSIBM.SYS" }
          ]
       },
       {
-         "title":"Srchfor",
-         "description":"ISPF: srchfor 'string'",
+         "title": "START",
+         "description": "ISPF: START new ISPF panel",
          "keys":[
-            { "special":"Home" },
-            { "normal":"E", "ctrl":"true" },
-            { "normal":"srchfor '"},
-            { "prompt":"String to find" },
-            { "normal":"'" },
-            { "special":"Enter" }
+            { "special": "Home" },
+            { "normal": "E", "ctrl": "true" },
+            { "normal": "START" },
+            { "special": "Enter" }
+         ]
+      },
+      {
+         "title": "Srchfor",
+         "description": "ISPF: srchfor 'string'",
+         "keys":[
+            { "special": "Home" },
+            { "normal": "E", "ctrl": "true" },
+            { "normal": "srchfor '"},
+            { "prompt": "String to find" },
+            { "normal": "'" },
+            { "special": "Enter" }
          ]
       }
    ]
