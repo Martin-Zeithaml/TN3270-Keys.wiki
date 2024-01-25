@@ -1,12 +1,12 @@
-# The Key Sequences for TN3270
+# The Key Sequences for Zowe TN3270
 
 ## Motivation
 
-When working on mainframe environment a lot of commands are being used. Very often these commands are being repeated, some environments has retrieve function or something similar. But what if I need to repeat a series of commands? And hit enter for each command? Or change the name of the dataset for another command? This problem is known and various vendors are using different techniques to achieve this. 
+When working on mainframe environment a lot of commands are being used. Very often these commands are being repeated, some environments has retrieve function. But what if I need to repeat a series of commands? And hit enter for each command? Or change the name of the dataset for another command? This problem is known and various vendors are using different techniques to achieve this. 
 
 ## The Key Sequences
 
-The Zowe TN3270 has implemented this feature as The Key Sequences. You can define the sequence of key strokes:
+The Zowe TN3270 has implemented this feature as **The Key Sequences**. You can define the sequence of key strokes:
 * Normal keys - `A`, `B`, ...
 * Key modifiers - `Ctrl`, `Alt`, `Shift`
 * Function keys - `F1`, `F2`, ...
@@ -19,7 +19,7 @@ Let's show couple examples and describe what is going on.
 
 ### Simple text
 
-As a `SPUFI` user, you need to type prefix `SYSIBM.SYS` several times when writing your query. Definition for such key sequence could be:
+As a `SPUFI` user you need to type prefix `SYSIBM.SYS` several times when writing your query. Definition for such key sequence could be:
 ```
 {
   "title": "SYSIBM", "description": "TEXT: SYSIBM.SYS",
@@ -57,24 +57,38 @@ We already know `title` and `description`, let's focus on the rest:
 ### Prompt Example
 Last example is using `prompt` feature to get the input and use it.
 ```
-      {
-         "title": "Srchfor",
-         "description": "ISPF: srchfor 'string'",
-         "keys":[
-            { "special": "Home" },
-            { "normal": "E", "ctrl": "true" },
-            { "normal": "srchfor '"},
-            { "prompt": "String to find" },
-            { "normal": "'" },
-            { "special": "Enter" }
-         ]
-      }
+{
+   "title": "Srchfor", "description": "ISPF: srchfor 'string'",
+   "keys":[
+      { "special": "Home" },
+      { "normal": "E", "ctrl": "true" },
+      { "normal": "srchfor '"},
+      { "prompt": "String to find" },
+      { "normal": "'" },
+      { "special": "Enter" }
+  ]
+}
 ```
+* `Home` and `Ctrl+E` is already known to us.
+* `search for '` with opening single parenthesis
+* `prompt` is the default browser prompt with provided string
+  * The input from this prompt is placed on the current cursor position
+* Closing `'` and `Enter`
 
 ## Everything Together
 
-* Where to save
+* Defaults
+  * [_keySequences.json](https://github.com/zowe/tn3270-ng2/blob/v2.x/staging/config/storageDefaults/sessions/_keySequences.json)
+  * `Erase Field`, `Erase from cursor`, `Clear`,
+  * `Reset`
+  * `PA1`, `PA2` and `PA3` 
+  * `PF13` to `PF24'
+* Location
+  * User
+  * Site
+  * ?
 * How to define keys
+  * [Event.key](https://www.toptal.com/developers/keycode)
 
 ```
 {
