@@ -83,10 +83,11 @@ Last example is using `prompt` feature to get the input and use it.
   * `Reset`
   * `PA1`, `PA2` and `PA3` 
   * `PF13` to `PF24'
-* Location
-  * User
-  * Site
-  * ?
+* Location of `_keySequences.json` file
+  * ZLUX or Site or User
+    * `{zowe.workspaceDirectory}/app-server/ZLUX/pluginStorage/org.zowe.terminal.tn3270/sessions`
+    * `{zowe.workspaceDirectory}/app-server/site/ZLUX/pluginStorage/org.zowe.terminal.tn3270/sessions`
+    * `{zowe.workspaceDirectory}/app-server/users/{userID}/ZLUX/pluginStorage/org.zowe.terminal.tn3270/sessions`
 * How to define keys
   * [Event.key](https://www.toptal.com/developers/keycode)
 
