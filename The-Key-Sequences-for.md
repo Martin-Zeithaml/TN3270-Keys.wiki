@@ -19,15 +19,17 @@ Let's show couple examples and describe what is going on.
 
 ### Simple text
 
-As a `SPUFI` user, you need to type prefix `SYSIBM.SYS` several times, when writing your query.
+As a `SPUFI` user, you need to type prefix `SYSIBM.SYS` several times when writing your query. Definition for such key sequence could be:
 ```
 {
-  "title":"SYSIBM", "description":"TEXT: SYSIBM.SYS",
+  "title": "SYSIBM", "description": "TEXT: SYSIBM.SYS",
   "keys":[
-    { "normal":"SYSIBM.SYS" }
+    { "normal": "SYSIBM.SYS" }
   ]
 }
 ```
+* The `title` is visible on the Key Sequences bar and the `description` is hover help for that menu item.
+* Keys - what will be typed on the current cursor position
 
 ```
 {
