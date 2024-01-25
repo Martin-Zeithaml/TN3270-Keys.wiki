@@ -79,7 +79,7 @@ Last example is using `prompt` feature to get the input and use it.
 
 * Defaults
   * [_keySequences.json](https://github.com/zowe/tn3270-ng2/blob/v2.x/staging/config/storageDefaults/sessions/_keySequences.json)
-  * `Erase Field`, `Erase from cursor`, `Clear`,
+  * `Erase Field`, `Erase from cursor`, `Clear`
   * `Reset`
   * `PA1`, `PA2` and `PA3` 
   * `PF13` to `PF24'
