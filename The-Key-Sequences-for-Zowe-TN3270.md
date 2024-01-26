@@ -140,7 +140,7 @@ This example as `_keySequences.json`:
 
 ## Useful Links
 
-* [User Guide for Zowe™ TN3270](https://docs.zowe.org/stable/user-guide/mvd-3270/)
+* [User Guide for Zowe TN3270](https://docs.zowe.org/stable/user-guide/mvd-3270/)
 * [Directory hierarchy](https://docs.zowe.org/stable/user-guide/mvd-configuration/#configuration-directories)
 * [TN3270 Github repository](https://github.com/zowe/tn3270-ng2/)
 * [WebUI on Open Mainframe Project Slack](https://openmainframeproject.slack.com/archives/GGGJPMS4W)
