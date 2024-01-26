@@ -34,7 +34,7 @@ As a `SPUFI` user you need to type prefix `SYSIBM.SYS` several times when writin
 ```
 * The `title` is visible on the Key Sequences bar and the `description` is hover help for that menu item
 * `SYSIBM.SYS` will be typed on the current cursor position
-  * Note: TN3270 is not checking if the current cursor position is editable
+  * Note: Zowe TN3270 is not checking if the current cursor position is editable
 
 ### Start New ISPF Panel
 
@@ -54,7 +54,7 @@ When using `ISPF` environment, you would be probably using a lot of `START`, `SW
 We already know `title` and `description`, let's focus on the rest:
 * `Home` key to get on the command line
   * This depends on your `ISPF` setting, this example suppose command line on the top
-* `Ctrl+E` is a defined keyboard shortcut for TN3270 to clear from the current cursor position till the end of the field
+* `Ctrl+E` is a defined [keyboard shortcut](https://docs.zowe.org/stable/user-guide/mvd-3270/#keyboard-shortcuts) for Zowe TN3270 to clear from the current cursor position till the end of the field
   * There might be previous command, it is better to delete entire command line
 * Type `START` and hit `Enter`
 
@@ -79,7 +79,7 @@ Last example is using `prompt` feature to get the input and use it.
   * The input from this prompt is placed on the current cursor position
 * Closing `'` and `Enter`
 
-Prompt example:
+Prompt example, which will produce `srchfor 'ZIIP'` and hits `Enter`:
 
 ![image](https://github.com/Martin-Zeithaml/TN3270-Keys/assets/66114686/d732aeb7-c12b-4eed-a7cf-e4d46d12d97d)
 
