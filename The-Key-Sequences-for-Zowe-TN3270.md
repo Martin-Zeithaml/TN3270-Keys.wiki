@@ -92,12 +92,10 @@ Prompt example:
   * `PA1`, `PA2` and `PA3` 
   * `PF13` to `PF24`
 * Location of `_keySequences.json` file
-  * ZLUX or Site or User
-    * `{zowe.workspaceDirectory}/app-server/ZLUX/pluginStorage/org.zowe.terminal.tn3270/sessions`
-    * `{zowe.workspaceDirectory}/app-server/site/ZLUX/pluginStorage/org.zowe.terminal.tn3270/sessions`
-    * `{zowe.workspaceDirectory}/app-server/users/{userID}/ZLUX/pluginStorage/org.zowe.terminal.tn3270/sessions`
+  * There is a [hierarchy of directories](https://docs.zowe.org/stable/user-guide/mvd-configuration/#configuration-directories)
+  * For example for the user: `{zowe.workspaceDirectory}/app-server/users/{userID}/ZLUX/pluginStorage/org.zowe.terminal.tn3270/sessions`
 * How to define keys
-  * [Event.key](https://www.toptal.com/developers/keycode)
+  * Corresponds to JavaScript [Event.key](https://www.toptal.com/developers/keycode)
 
 ## Example
 This example as `_keySequences.json`:
