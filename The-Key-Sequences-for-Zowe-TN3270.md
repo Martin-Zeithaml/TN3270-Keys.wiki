@@ -2,7 +2,7 @@
 
 ## Motivation
 
-When working on mainframe environment a lot of commands are being used. Very often these commands are being repeated, some environments has retrieve function. But what if I need to repeat a series of commands? And hit enter or press tab between the commands Or change the name of the dataset for another command? This problem is known and various vendors are using different techniques to achieve this. 
+When working on mainframe environment a lot of commands are being used. Very often these commands are repeating, some environments has retrieve function. But what if I need to repeat a series of commands? And hit enter or press tab between the commands? Or change the name of the dataset for another command? This problem is known and various vendors are using different techniques to achieve this.
 
 ## The Key Sequences
 
