@@ -12,6 +12,10 @@ The Zowe TN3270 has implemented this feature as **The Key Sequences**. You can d
 * Function keys - `F1`, `F2`, ...
 * Combinations
 * Prompt - get the value as user's input
+* Accesbible thru top right menu bar
+
+![image](https://github.com/Martin-Zeithaml/TN3270-Keys/assets/66114686/9abb1db1-d151-40d0-bb89-f405f8d9dd32)
+
 
 ## Examples
 
@@ -69,13 +73,15 @@ Last example is using `prompt` feature to get the input and use it.
   ]
 }
 ```
-* `Home` and `Ctrl+E` is already known to us.
+* `Home` and `Ctrl+E` is already known to us
 * `search for '` with opening single parenthesis
 * `prompt` is the default browser prompt with provided string
   * The input from this prompt is placed on the current cursor position
 * Closing `'` and `Enter`
 
-## Everything Together
+![image](https://github.com/Martin-Zeithaml/TN3270-Keys/assets/66114686/d732aeb7-c12b-4eed-a7cf-e4d46d12d97d)
+
+## Defaults and Location
 
 * Defaults
   * [_keySequences.json](https://github.com/zowe/tn3270-ng2/blob/v2.x/staging/config/storageDefaults/sessions/_keySequences.json)
@@ -91,6 +97,8 @@ Last example is using `prompt` feature to get the input and use it.
 * How to define keys
   * [Event.key](https://www.toptal.com/developers/keycode)
 
+## Example
+This example as `_keySequences.json`:
 ```
 {
    "keySequences" :[
