@@ -12,7 +12,7 @@ The Zowe TN3270 has implemented this feature as **The Key Sequences**. You can d
 * Function keys - `F1`, `F2`, ...
 * Combinations
 * Prompt - get the value as user's input
-* Accesbible thru top right menu bar
+* Accessible via top right menu bar
 
 ![image](https://github.com/Martin-Zeithaml/TN3270-Keys/assets/66114686/9abb1db1-d151-40d0-bb89-f405f8d9dd32)
 
@@ -79,6 +79,8 @@ Last example is using `prompt` feature to get the input and use it.
   * The input from this prompt is placed on the current cursor position
 * Closing `'` and `Enter`
 
+Prompt example:
+
 ![image](https://github.com/Martin-Zeithaml/TN3270-Keys/assets/66114686/d732aeb7-c12b-4eed-a7cf-e4d46d12d97d)
 
 ## Defaults and Location
@@ -88,7 +90,7 @@ Last example is using `prompt` feature to get the input and use it.
   * `Erase Field`, `Erase from cursor`, `Clear`
   * `Reset`
   * `PA1`, `PA2` and `PA3` 
-  * `PF13` to `PF24'
+  * `PF13` to `PF24`
 * Location of `_keySequences.json` file
   * ZLUX or Site or User
     * `{zowe.workspaceDirectory}/app-server/ZLUX/pluginStorage/org.zowe.terminal.tn3270/sessions`
