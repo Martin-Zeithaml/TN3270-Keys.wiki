@@ -11,7 +11,7 @@ The Zowe TN3270 has implemented this feature as **The Key Sequences**. You can d
 * Key modifiers - `Ctrl`, `Alt`, `Shift`
 * Function keys - `F1`, `F2`, ...
 * Combinations
-* Prompt - get the value as user's input
+* Prompt - get the value from input
 * Accessible via top right menu bar
 
 ![image](https://github.com/Martin-Zeithaml/TN3270-Keys/assets/66114686/9abb1db1-d151-40d0-bb89-f405f8d9dd32)
